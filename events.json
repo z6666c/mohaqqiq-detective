@@ -4,18 +4,28 @@
   "from": 21,
   "to": 24,
   "start": "2026-11-09",
-  "streakGold": 2500
+  "streakGold": 2500,
+  "gold": 300,
+  "bonus": 100
  },
  "weekly": {
   "day": 4,
   "from": 18,
   "hours": 30,
-  "every": 2
+  "every": 2,
+  "gold": [
+   1500,
+   1200,
+   900,
+   600,
+   300
+  ]
  },
  "witness": {
   "day": 1,
   "period": 14,
-  "anchor": "2026-11-09"
+  "anchor": "2026-11-09",
+  "gold": 500
  },
  "seasons": [
   {
